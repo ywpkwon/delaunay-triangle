@@ -1,0 +1,23 @@
+#!gmake
+
+CC = g++
+OPT = -O3
+
+FREEGLUT = /opt/homebrew/opt/freeglut
+
+INCS = -DGL_SILENCE_DEPRECATION
+LIBS = -framework GLUT -framework OpenGL -lobjc
+
+TARGETS = delaunay
+OBJECTS = delaunay.o
+
+default: $(TARGETS)
+
+clean:
+	/bin/rm -f *.o $(TARGETS)
+
+delaunay: delaunay.o
+	$(CC) delaunay.o $(LIBS) -o delaunay
+
+delaunay.o: delaunay.cpp BBCK.h LinearAl.h
+	$(CC) delaunay.cpp -c $(OPT) $(INCS)

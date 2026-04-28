@@ -1,0 +1,9 @@
+[project]
+name = "py"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.10.9",
+    "scipy>=1.17.1",
+]

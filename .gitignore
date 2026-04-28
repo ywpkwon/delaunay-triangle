@@ -1,0 +1,21 @@
+# Python
+py/.venv/
+py/__pycache__/
+
+# Build artifacts
+cpp/*.o
+cpp/delaunay
+
+# Output files
+cpp/result.txt
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+*.dll
+Thumbs.db
+ehthumbs.db
+Desktop.ini
